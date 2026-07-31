@@ -37,7 +37,7 @@ categories:
   - research
 ---
 
-The research achievement has been reported in the official website of [SUSTECH]((https://newshub.sustech.edu.cn/en/?p=37198))
+The research achievement has been reported on the official website of [SUSTECH](https://newshub.sustech.edu.cn/en/?p=37198)
 and [SIQSE](https://siqse.sustech.edu.cn/en/Index/view/id/1322).
 
 Dense coding is one of the earliest and most prominent quantum protocols that reveal the power of quantum entanglement in communication. Although it has been intensively studied, it has typically been restricted to scenarios where the receiver can perform global measurements to decode information, which is experimentally challenging. Thus, it is natural to impose locality conditions on the decoders from a practical perspective.

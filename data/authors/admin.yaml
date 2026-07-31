@@ -1,0 +1,124 @@
+schema: hugoblox/author/v1
+slug: admin
+is_owner: true
+
+name:
+  display: Kun WANG
+  given: Kun
+  family: WANG
+  alternate: 王琨
+  pronunciation: ""
+  pronouns: ""
+
+postnominals:
+  - PhD
+
+role: Associate Researcher
+
+bio: |
+  My research develops practical foundations for reliable and scalable quantum
+  information processing. I work across photonic quantum computing, quantum
+  characterization, verification and validation, distributed quantum
+  estimation, and quantum information theory. A recurring goal is to turn
+  rigorous performance guarantees into methods that can be implemented on
+  current and emerging quantum platforms.
+
+  I am an Associate Researcher and Outstanding Young Talent in the College of
+  Computer Science and Technology at the National University of Defense
+  Technology (NUDT). At NUDT, I study photonic quantum algorithms, efficient
+  quantum verification, distributed estimation, and error processing.
+
+  Before joining NUDT, I was a Senior Researcher at the Institute for Quantum
+  Computing, Baidu Research, from 2020 to 2023. I led the development of the
+  Quantum Error Processing ([QEP](https://quantum-hub.baidu.com/qep/tutorial-overview))
+  toolkit for characterizing, mitigating, and correcting errors in quantum
+  devices through software.
+
+  Previously, I was a postdoc at the Shenzhen Institute for Quantum Science and
+  Engineering (SIQSE), Southern University of Science and Technology, where I
+  worked with Prof. [Masahito Hayashi](https://mhayashi.info/). 
+  
+  I received my Ph.D. from Nanjing University in 2019 under the supervision of Prof.
+  [Fangmin Song](https://cs.nju.edu.cn/58/24/c2639a153636/page.htm). In 2017, I
+  visited the University of Technology Sydney under the supervision of Prof.
+  [Runyao Duan](https://profiles.uts.edu.au/Runyao.Duan), supported by the China
+  Scholarship Council. In 2018, I visited SIQSE under the supervision of Prof.
+  Masahito Hayashi.
+
+  As of July 2026, my publications have received 517 citations on Google
+  Scholar, with an h-index of 12.
+
+affiliations:
+  - name: College of Computer Science and Technology, National University of Defense Technology
+    url: https://www.nudt.edu.cn/yssz/jsjxy/index.htm
+
+links:
+  - icon: at-symbol
+    url: mailto:nju.wangkun@gmail.com
+    label: Email
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=9pDyyUAAAAAJ&hl=en
+    label: Google Scholar
+  - icon: academicons/arxiv
+    url: https://arxiv.org/a/wang_k_6
+    label: arXiv
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0001-5289-4577
+    label: ORCID
+  - icon: brands/github
+    url: https://github.com/kun-wang
+    label: GitHub
+
+interests:
+  - Photonic Quantum Computing
+  - Quantum Characterization, Verification, and Validation
+  - Distributed Quantum Estimation
+  - Quantum Information Theory
+
+education:
+  - degree: PhD in Computer Science
+    institution: Nanjing University
+    start: 2013-09-01
+    end: 2019-06-30
+  - degree: Visiting Student Supported by CSC
+    institution: University of Technology Sydney (UTS:QSI)
+    start: 2017-01-01
+    end: 2017-12-31
+  - degree: BS in Computer Science
+    institution: Nanjing University
+    start: 2009-09-01
+    end: 2013-06-30
+
+experience:
+  - role: Associate Researcher
+    org: College of Computer Science and Technology, National University of Defense Technology
+    start: 2024-04-15
+    summary: |
+      Our research focuses on quantum noise mitigation and quantum algorithms
+      that address the critical challenges associated with scaling photonic
+      quantum systems. We aim to overcome noise-induced performance limitations
+      and enhance the stability, accuracy, and engineering feasibility of
+      photonic quantum information processing.
+    button:
+      text: Visit NUDT
+      url: https://www.nudt.edu.cn/yssz/jsjxy/index.htm
+      icon: hero/arrow-top-right-on-square
+  - role: Senior Researcher
+    org: Institute for Quantum Computing, Baidu Research
+    start: 2020-08-12
+    end: 2023-12-29
+    summary: |
+      Researched quantum error processing and led the development of the
+      [QEP](https://quantum-hub.baidu.com/qep/tutorial-overview) toolkit for
+      manipulating errors in quantum devices using software solutions.
+  - role: Postdoc
+    org: Shenzhen Institute for Quantum Science and Engineering, SUSTech
+    start: 2019-06-20
+    end: 2020-07-31
+    summary: Research on quantum information theory and quantum verification.
+
+awards:
+  - title: Shenzhen Industrial Development and Innovation Talent Award
+    awarder: Shenzhen
+    date: "2023-01-01"
+    icon: hero/trophy

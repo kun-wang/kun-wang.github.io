@@ -8,7 +8,9 @@ authors:
 - admin
 - Nan Wu
 - Fangmin Song
-doi: "10.1038/s41598-019-57302-0"
+hugoblox:
+  ids:
+    doi: "10.1038/s41598-019-57302-0"
 tags: 
 - quantum entanglement
 - uncertainty relation
@@ -30,8 +32,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: "https://www.nature.com/articles/s41598-019-57302-0.pdf?pdf=button%20sticky"
-url_source: 'https://www.nature.com/articles/s41598-019-57302-0'
+links:
+  - type: pdf
+    url: "https://www.nature.com/articles/s41598-019-57302-0.pdf?pdf=button%20sticky"
+  - type: source
+    url: "https://www.nature.com/articles/s41598-019-57302-0"
 # url_video: ''
 # url_dataset: ''
 # url_poster: ''
@@ -48,5 +53,6 @@ publishDate: '2020-01-16'
 publication_types:
 - '2'
 abstract: "In this paper we investigate the relationship between direct-sum majorization formulation of uncertainty relations and entanglement, for the case of two observables. Our primary results are entanglement detection methods based on direct-sum majorization uncertainty relations. These detectors provide a set of sufficient conditions for detecting entanglement whose number grows linearly with the dimension of the state being detected."
-publication: '*Scientific Reports*'
+publication:
+  name: "Scientific Reports"
 ---

@@ -3,7 +3,7 @@
 
 title: Application of the resource theory of channels to communication scenarios
 subtitle: ''
-summary: ''
+summary: "A resource theory built around communication-useless constant channels yields operational results for one-shot channel coding and simulation, and clarifies the role of nonsignaling assistance."
 authors:
 - Ryuji Takagi
 - admin
@@ -12,7 +12,9 @@ author_notes:
 - "Corresponding Author"
 - "Corresponding Author"
 - "Corresponding Author"
-doi: "10.1103/PhysRevLett.124.120502"
+hugoblox:
+  ids:
+    doi: "10.1103/PhysRevLett.124.120502"
 tags: 
 - resource theory of quantum channels
 - nonsignaling assisted classical capacity
@@ -21,7 +23,7 @@ categories:
 - research
 date: '2020-02-19'
 lastmod: '2020-02-19'
-featured: false
+featured: true
 draft: false
 
 # Featured image
@@ -33,8 +35,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: https://arxiv.org/pdf/1910.01125
-url_source: 'https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.120502'
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/1910.01125"
+  - type: source
+    url: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.120502"
 # url_video: ''
 # url_dataset: ''
 # url_poster: ''
@@ -53,6 +58,7 @@ publishDate: '2020-02-19'
 publication_types:
 - '2'
 abstract: "We introduce a resource theory of channels relevant to communication via quantum channels, in which the set of constant channels—useless channels for communication tasks—are considered as free resources. We find that our theory with such a simple structure is useful to address central problems in quantum Shannon theory—in particular, we provide a converse bound for the one-shot nonsignaling assisted classical capacity that naturally leads to its strong converse property, as well as obtain the one-shot channel simulation cost with nonsignaling assistance. We clarify an intimate connection between the nonsignaling assistance and our formalism by identifying the nonsignaling assisted channel coding with the channel transformation under the maximal set of resource nongenerating superchannels, providing a physical characterization of the latter. Our results provide new perspectives and concise arguments to those problems, connecting the recently developed fields of resource theories to “classic” settings in quantum information theory and shedding light on the validity of resource theories of channels as effective tools to address practical problems."
-publication: '*Physical Review Letters*'
+publication:
+  name: "Physical Review Letters"
 ---
 

@@ -12,7 +12,9 @@ author_notes:
 - 
 - "Corresponding Author"
 - "Corresponding Author"
-doi: "10.1038/s41534-023-00797-3"
+hugoblox:
+  ids:
+    doi: "10.1038/s41534-023-00797-3"
 tags: 
 - quantum estimation
 - noisy intermediate-scale quantum
@@ -38,9 +40,13 @@ image:
   preview_only: false
 
 # Links
-url_pdf: https://www.nature.com/articles/s41534-023-00797-3.pdf
-url_source: 'https://www.nature.com/articles/s41534-023-00797-3'
-url_project: 'https://pypi.org/project/qcompute-qep/'
+links:
+  - type: pdf
+    url: "https://www.nature.com/articles/s41534-023-00797-3.pdf"
+  - type: source
+    url: "https://www.nature.com/articles/s41534-023-00797-3"
+  - type: project
+    url: "https://pypi.org/project/qcompute-qep/"
 # url_dataset: ''
 # url_poster: ''
 # url_slides: ''
@@ -52,7 +58,8 @@ url_project: 'https://pypi.org/project/qcompute-qep/'
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: [qep]
-publication: '*npj Quantum Information*'
+publication:
+  name: "npj Quantum Information"
 publishDate: '2024-01-03'
 publication_types:
 - '2'

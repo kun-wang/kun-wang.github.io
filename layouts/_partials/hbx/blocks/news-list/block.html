@@ -1,0 +1,33 @@
+{{/* Custom Hugo Blox block that preserves the site's file-based news workflow. */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $content := $block.content | default dict }}
+{{ $title := index $content "title" | default "Recent News" }}
+{{ $file := index $content "file" | default "content/news-list.dat" }}
+{{ $count := index $content "count" | default 5 }}
+{{ $archiveURL := index $content "archive_url" | default "/news/" }}
+{{ $lines := split (readFile $file) "\n" }}
+{{ $items := slice }}
+{{ range $lines }}
+  {{ if strings.TrimSpace . }}
+    {{ $items = $items | append . }}
+  {{ end }}
+{{ end }}
+
+<div class="mx-auto max-w-5xl px-6">
+  <h2 class="mb-10 text-center text-3xl font-bold text-gray-900 dark:text-white">
+    {{ $title | emojify | $page.RenderString }}
+  </h2>
+  <div class="news-list space-y-5 text-lg text-gray-700 dark:text-gray-200">
+    {{ range first $count $items }}
+      <article class="rounded-xl border border-slate-200/80 bg-white/80 p-5 shadow-sm backdrop-blur dark:border-slate-700 dark:bg-slate-900/70">
+        {{ . | emojify | $page.RenderString }}
+      </article>
+    {{ end }}
+  </div>
+  <div class="mt-8 text-center">
+    <a class="font-semibold text-primary-600 hover:text-primary-700 dark:text-primary-400" href="{{ $archiveURL | relURL }}">
+      See all news →
+    </a>
+  </div>
+</div>

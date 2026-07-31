@@ -8,7 +8,9 @@ authors:
 - Masahito Hayashi
 - Kun Fang
 - admin
-doi: "10.1109/TIT.2021.3064009"
+hugoblox:
+  ids:
+    doi: "10.1109/TIT.2021.3064009"
 tags: 
 - resource theory of coherence
 - quantum coherence distillation
@@ -29,8 +31,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: 'https://arxiv.org/pdf/2002.12004'
-url_source: 'https://ieeexplore.ieee.org/document/9370124/'
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/2002.12004"
+  - type: source
+    url: "https://ieeexplore.ieee.org/document/9370124/"
 # url_dataset: ''
 # url_poster: ''
 # url_project: ''
@@ -45,7 +50,8 @@ url_source: 'https://ieeexplore.ieee.org/document/9370124/'
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publication: '*IEEE Transactions on Information Theory*'
+publication:
+  name: "IEEE Transactions on Information Theory"
 publishDate: '2021-03-04'
 publication_types:
 - '2'

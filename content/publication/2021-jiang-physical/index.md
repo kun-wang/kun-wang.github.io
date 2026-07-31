@@ -3,7 +3,7 @@
 
 title: "Physical Implementability of Linear Maps and Its Application in Error Mitigation"
 subtitle: ''
-summary: ''
+summary: "A computable measure of physical implementability quantifies the cost of simulating nonphysical linear maps and establishes fundamental sampling limits for quasiprobability-based quantum error mitigation."
 authors:
 - Jiaqing Jiang
 - admin
@@ -11,7 +11,9 @@ authors:
 author_notes:
 - "Equal contribution"
 - "Equal contribution"
-doi: "10.22331/q-2021-12-07-600"
+hugoblox:
+  ids:
+    doi: "10.22331/q-2021-12-07-600"
 tags: 
 - quantum error mitigation
 - quasiprobability decomposition
@@ -20,7 +22,7 @@ categories:
 - research
 date: '2021-12-07'
 lastmod: '2021-12-07'
-featured: false
+featured: true
 draft: false
 
 
@@ -33,8 +35,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: "https://quantum-journal.org/papers/q-2021-12-07-600/"
-url_source: "https://arxiv.org/abs/2012.10959"
+links:
+  - type: pdf
+    url: "https://quantum-journal.org/papers/q-2021-12-07-600/"
+  - type: source
+    url: "https://arxiv.org/abs/2012.10959"
 # url_dataset: ''
 # url_poster: ''
 # url_project: ''
@@ -47,7 +52,8 @@ url_source: "https://arxiv.org/abs/2012.10959"
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
-publication: '*Quantum*'
+publication:
+  name: "Quantum"
 projects: []
 publishDate: '2021-12-07'
 publication_types:

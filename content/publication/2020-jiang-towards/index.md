@@ -19,7 +19,9 @@ author_notes:
 - "Equal contribution"
 - "Equal contribution"
 - "Equal contribution"
-doi: "10.1038/s41534-020-00317-7"
+hugoblox:
+  ids:
+    doi: "10.1038/s41534-020-00317-7"
 tags: 
 - quantum state verification
 - local measurement 
@@ -40,8 +42,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: https://www.nature.com/articles/s41534-020-00317-7.pdf
-url_source: 'https://www.nature.com/articles/s41534-020-00317-7'
+links:
+  - type: pdf
+    url: "https://www.nature.com/articles/s41534-020-00317-7.pdf"
+  - type: source
+    url: "https://www.nature.com/articles/s41534-020-00317-7"
 # url_video: 'https://youtu.be/spyMdKPZtjk'
 # url_dataset: ''
 # url_poster: ''
@@ -55,7 +60,8 @@ url_source: 'https://www.nature.com/articles/s41534-020-00317-7'
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publication: '*npj Quantum Information*'
+publication:
+  name: "npj Quantum Information"
 publishDate: '2020-10-27'
 publication_types:
 - '2'

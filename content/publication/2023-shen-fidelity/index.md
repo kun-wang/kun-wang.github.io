@@ -10,7 +10,9 @@ authors:
 author_notes:
 - 
 - "Corresponding Author"
-doi: "10.48550/arXiv.2312.13730"
+hugoblox:
+  ids:
+    doi: "10.48550/arXiv.2312.13730"
 tags: 
 - quantum estimation
 - QCVV
@@ -30,8 +32,11 @@ image:
   preview_only: false
 
 # Links:
-url_pdf: https://arxiv.org/pdf/2312.13730
-url_source: 'https://arxiv.org/abs/2312.13730'
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/2312.13730"
+  - type: source
+    url: "https://arxiv.org/abs/2312.13730"
 # url_dataset: ''
 # url_poster: ''
 # url_project: ''
@@ -45,7 +50,8 @@ url_source: 'https://arxiv.org/abs/2312.13730'
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
-publication: '*arXiv preprint arXiv:2312.13730*'
+publication:
+  name: "arXiv preprint arXiv:2312.13730"
 publishDate: '2023-12-21'
 publication_types:
 - '2'

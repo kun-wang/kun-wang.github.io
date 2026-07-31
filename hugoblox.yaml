@@ -1,0 +1,8 @@
+build:
+  # Version tested locally and used by GitHub Actions.
+  hugo_version: '0.164.0'
+deploy:
+  host: github-pages
+template:
+  id: academic-cv
+  name: Academic CV

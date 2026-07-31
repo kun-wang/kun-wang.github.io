@@ -1,139 +1,165 @@
-# SITE SETUP
-# Guide: https://wowchemy.com/docs/getting-started/
-# Documentation: https://wowchemy.com/docs/
-# This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
+hugoblox:
+  schema: "2.0"
 
-# Appearance. See the following documentation for theme and font configuration
-# https://wowchemy.com/docs/getting-started/customization/
+  identity:
+    name: "Kun Wang"
+    organization: "National University of Defense Technology"
+    type: person
+    tagline: "Photonic quantum computing, quantum verification, and quantum information"
+    description: "Kun Wang's academic website on photonic quantum computing, quantum characterization, verification, validation, and quantum information theory."
+    social:
+      twitter: ""
 
-appearance:
-  theme_day: Ocean  # Ocean, Minimal, Strawberry
-  theme_night: Ocean
-  # Optional: Minimal (modern), Classic (original Academic v1 style), 
-  # Native: use device fonts for maximum performance, Mr Robot (futuristic), Rose (traditional serif)
-  font: Classic      
-  font_size: l   # Optional: xs, s, m, l, xl.
+  theme:
+    mode: system
+    # visual styling. Available packs shown by the current Academic CV demo include default, coffee, contrast, cupcake, dracula, marine, matcha, minimal, retro, solar, and synthwave.
+    pack: contrast
+    colors:
+      primary: sky
+      secondary: cyan
+      neutral: slate
+    colors_light: {}
+    colors_dark: {}
+    surfaces:
+      background: ""
+      foreground: ""
+      header:
+        background: ""
+        foreground: ""
+      footer:
+        background: ""
+        foreground: ""
 
-# SEO
+  typography:
+    pack: academic
 
-marketing:
-  seo:
-    site_type: Person
-    local_business_type: ''
-    org_name: 'Quantum'
-    description: 'Targeting at quantum.'
-    twitter: 'https://twitter.com/QuantumMan2018'
-  analytics:
-    google_analytics: ''
-    baidu_tongji: ''
-  verification:
-    google: ''
-    baidu: ''
+  layout:
+    radius: md
+    spacing: comfortable
+    avatar_shape: circle
 
-# Site header
-
-header:
-  navbar:
+  header:
     enable: true
-    align: 1  # Change the position of the menu. 1 for left, 2 for center, and 3 for right.
-    show_logo: true
-    show_language: false
-    show_day_night: true
-    show_search: true
-    highlight_active_link: true
+    style: navbar
+    sticky: true
+    align: left
+    search: true
+    theme_toggle: true
+    # Allow visitors to select a visual theme pack.
+    theme_picker: true
+    language_switcher: false
+    cta:
+      enable: false
+      text: ""
+      url: ""
 
-# Site footer
+  footer:
+    style: minimal
+    language_switcher: false
+    text: ""
 
-footer:
   copyright:
-    notice: '© {year} Kun Wang. This work is licensed under {license}.'
+    notice: "© {year} {name}. This work is licensed under {license}."
     license:
-      enable: true
+      type: cc
       allow_derivatives: false
       share_alike: false
       allow_commercial: false
 
-# Localization
+  seo:
+    title: ""
+    location:
+      address:
+        street: ""
+        city: Changsha
+        region: Hunan
+        postal_code: ""
+        country: China
+      coordinates:
+        latitude: null
+        longitude: null
+      phone: ""
+    ai:
+      allow:
+        - /
+      disallow: []
+      note: "Public academic and professional information."
+      contact: "mailto:nju.wangkun@gmail.com"
 
-locale:
-  date_format: 'Jan 2, 2006'
-  time_format: '3:04 PM'
-  address_format: en-us
+  content:
+    math:
+      enable: true
+    toc:
+      enable: true
+    reading_time:
+      enable: true
+    citations:
+      style: apa
 
-# Site features
-
-features:
-  syntax_highlighter:
-    theme_light: github-light
-    theme_dark: dracula
-  math:
-    enable: true
-  privacy_pack:
-    enable: false
-  repository:
-    url: 'https://github.com/<username>/<repository>'
-    content_dir: content
-    branch: main
-  avatar:
-    gravatar: false
-    shape: circle
-  comment:
-    provider: ''
-    disqus:
-      shortname: ''
-      show_count: true
-    commento:
-      url: ''
-    giscus:
-      repo: ''
-      repo_id: ''
-      category: ''
-      category_id: ''
   search:
-    provider: wowchemy
-    algolia:
-      app_id: ''
-      api_key: ''
-      index_name: ''
-      show_logo: false
-  map:
-    provider: ''
-    api_key: ''
-    zoom: 15
+    enable: true
+    suggestions:
+      - Quantum verification
+      - Photonic quantum computing
+      - Quantum information
+    quick_actions: []
 
-# Extensions
-extensions:
-  cms:
+  comments:
+    enable: false
+    provider: ""
+
+  analytics:
+    google:
+      measurement_id: ""
+    google_tag_manager:
+      container_id: ""
+    plausible:
+      domain: ""
+    fathom:
+      site_id: ""
+    pirsch:
+      site_id: ""
+    clarity:
+      project_id: ""
+    baidu:
+      site_id: ""
+
+  verification:
+    google: ""
+    bing: ""
+    baidu: ""
+    yandex: ""
+    pinterest: ""
+    naver: ""
+
+  repository:
+    enable: true
+    url: "https://github.com/kun-wang/kun-wang.github.io"
     branch: main
-    local_backend: false
-  academicons:
-    enable: true
-  isotope:     # Enable if you use the Portfolio widget or Publication filter
-    enable: true
+    content_dir: content
 
-# Citation style
-publications:
-  date_format: January 2006
-  citation_style: apa
-  
-# Security
+  locale:
+    date_format: "Jan 2, 2006"
+    time_format: "3:04 PM"
+    address_format: en-us
 
-security:
-  # Allow frame for embedding speaker notes in slides
-  allow_frame: true
-icon:
-  pack:
-    ai: true
+  security:
+    csp:
+      policy: ""
+      report_only: false
+    frame_options: allow
+    permissions_policy: ""
 
-# Configuration of project pages.
-projects:
-  post_view: 2
-  publication_view: 2
-  talk_view: 2
+  privacy:
+    enable: false
+    anonymize_analytics: true
 
+  debug:
+    enable: false
+    hud:
+      position: bottom-left
+      opacity: 1.0
+    export_logs: true
 
-#Advanced
-reading_time: true
-section_pager: false
-profile: false
-sharing: true
+  pro:
+    hide_attribution: false

@@ -1,0 +1,67 @@
+name: Build
+
+env:
+  HUGO_VERSION: "0.164.0"
+  NODE_VERSION: "22"
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.head_ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install web dependencies
+        run: npm ci
+
+      - name: Setup Hugo Extended
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: ${{ env.HUGO_VERSION }}
+          extended: true
+
+      - name: Cache Hugo modules and generated resources
+        uses: actions/cache@v5
+        with:
+          path: |
+            /tmp/hugo_cache_runner/
+            resources/
+          key: ${{ runner.os }}-hugo-${{ hashFiles('go.mod', 'go.sum', 'config/**/*', 'assets/**/*') }}
+          restore-keys: |
+            ${{ runner.os }}-hugo-
+
+      - name: Build with Hugo
+        env:
+          HUGO_ENVIRONMENT: production
+        run: hugo --minify --cleanDestinationDir
+
+      - name: Generate search index
+        run: npm run pagefind
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./public

@@ -11,7 +11,6 @@ authors:
 - Ping Xu
 - Haixing Hu
 - Fangmin Song
-doi: "10.1103/PRXQuantum.3.030346"
 tags: 
 - quantum walks
 - grover walk with absorbing boundaries
@@ -32,8 +31,11 @@ image:
   preview_only: false
 
 # links:
-url_pdf: 'https://arxiv.org/pdf/1601.08122'
-url_source: 'https://link.springer.com/article/10.1007/s11128-016-1353-5'
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/1601.08122"
+  - type: source
+    url: "https://link.springer.com/article/10.1007/s11128-016-1353-5"
 # url_video: ''
 # url_dataset: ''
 # url_poster: ''
@@ -48,7 +50,8 @@ url_source: 'https://link.springer.com/article/10.1007/s11128-016-1353-5'
 #   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2016-06-07'
-publication: '*Quantum Information Processing*'
+publication:
+  name: "Quantum Information Processing"
 publication_types:
 - '2'
 abstract: "In this paper, we study Grover walks on a line with one and two absorbing boundaries. In particular, we present some results for the absorbing probabilities in both a semi-finite and finite line. Analytical expressions for these absorbing probabilities are presented by using the combinatorial approach. These results are perfectly matched with numerical simulations. We show that the behavior of Grover walks on a line with absorbing boundaries is strikingly different from that of classical walks and that of Hadamard walks."

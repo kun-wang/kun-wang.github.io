@@ -2,7 +2,7 @@
 title: "量子噪声处理实习生招聘"
 
 # Summary for listings and search engines
-summary: '诚挚欢迎热爱量子计算、学习动手能力强的有志之士申请量子噪声处理实习生，和百度量子计算研究所的研究员、工程师们一起推进量子噪声处理工具集 [QEP](https://quantum-hub.baidu.com/qep/tutorial-overvie) 的研发工作。'
+summary: '诚挚欢迎热爱量子计算、学习动手能力强的有志之士申请量子噪声处理实习生，和百度量子计算研究所的研究员、工程师们一起推进量子噪声处理工具集 [QEP](https://quantum-hub.baidu.com/qep/tutorial-overview) 的研发工作。'
 
 # Link this post with a project
 projects: []
@@ -51,7 +51,7 @@ categories:
 
 ## 工作职责
 
-您将和研究所的王琨研究员、工程师们一起推进量子噪声处理工具集 [QEP](https://quantum-hub.baidu.com/qep/tutorial-overvie) 的研发工作。该工具集旨在从软件层面处理近期量子设备中广泛存在的量子噪声。实习可选择的方向包括但不限于：
+您将和研究所的王琨研究员、工程师们一起推进量子噪声处理工具集 [QEP](https://quantum-hub.baidu.com/qep/tutorial-overview) 的研发工作。该工具集旨在从软件层面处理近期量子设备中广泛存在的量子噪声。实习可选择的方向包括但不限于：
 
 + **评估近期量子设备的性能**并衡量其可扩展性（关键字：Randomized Benchmarking, Quantum Estimation, Quantum Verification）；
 

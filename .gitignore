@@ -8,6 +8,14 @@ public/
 jsconfig.json
 node_modules/
 .hugo_build.lock
+hugo_stats.json
+pagefind/
+static/pagefind/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
 
 ## 
 *.DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "kun-wang-academic-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kun Wang's academic website, powered by Hugo Blox Kit.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/run-hugo.mjs server --disableFastRender",
+    "build:hugo": "node scripts/run-hugo.mjs --minify --cleanDestinationDir",
+    "build": "npm run build:hugo && npm run pagefind",
+    "pagefind": "pagefind --site public"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "4.2.4",
+    "@tailwindcss/typography": "0.5.19",
+    "pagefind": "1.5.2",
+    "preact": "10.29.1",
+    "tailwindcss": "4.2.4"
+  }
+}

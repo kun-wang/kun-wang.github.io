@@ -7,7 +7,9 @@ summary: ''
 authors:
 - admin
 - Masahito Hayashi
-doi: "10.1109/TIT.2021.3060452"
+hugoblox:
+  ids:
+    doi: "10.1109/TIT.2021.3060452"
 tags: 
 - entanglement-assisted classical communication
 - single-letter capacity
@@ -29,9 +31,13 @@ image:
   preview_only: false
 
 # links:
-url_pdf: "https://arxiv.org/pdf/2001.01845"
-url_source: "https://ieeexplore.ieee.org/document/9358235"
-url_video: "https://confcats-event-sessions.s3.amazonaws.com/isit20/videos/1154.mp4"
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/2001.01845"
+  - type: source
+    url: "https://ieeexplore.ieee.org/document/9358235"
+  - type: video
+    url: "https://confcats-event-sessions.s3.amazonaws.com/isit20/videos/1154.mp4"
 # url_dataset: ''
 # url_poster: ''
 # url_project: ''
@@ -48,7 +54,8 @@ publishDate: '2021-02-19'
 publication_types:
 - '2'
 abstract: "We study classical communication over a noisy quantum channel when bipartite states are preshared between the sender and the receiver, and one of the following encoding strategies are available: i) local operations; ii) local operations and one-way classical communication; iii) local operations and global permutations. Our main result is a capacity formula for strategy iii). This formula's two endpoints are the capacity formula in strategy i) and the entanglement-assisted classical capacity. Interestingly, these capacities satisfy the strong converse property, and thus the formula serves as a sharp dividing line between achievable and unachievable rates of communication. We prove that the difference between the capacities by strategy i) and strategy iii) is upper bounded by the discord of formation of the preshared state. What's more, we show that strategy ii) has no advantage over strategy i) in the weak converse regime. As examples, we derive these capacities analytically by the above strategies for some fundamental quantum channels. In some cases, the capacity of strategy iii) is strictly larger than those of strategies i) and ii) whenever entanglement assistance is available. Our results witness the power of random permutation in entanglement-assisted classical communication."
-publication: '*IEEE Transactions on Information Theory*'
+publication:
+  name: "IEEE Transactions on Information Theory"
 ---
 
 ## Abstract
@@ -57,4 +64,4 @@ publication: '*IEEE Transactions on Information Theory*'
 
 ---
 
-Published in [{{< param publication >}}](https://doi.org/{{< param doi >}}).
+Published in [IEEE Transactions on Information Theory](https://doi.org/10.1109/TIT.2021.3060452).

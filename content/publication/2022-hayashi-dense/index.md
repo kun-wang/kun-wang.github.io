@@ -10,7 +10,9 @@ authors:
 author_notes:
 - "Corresponding Author"
 - "Corresponding Author"
-doi: "10.1103/PRXQuantum.3.030346"
+hugoblox:
+  ids:
+    doi: "10.1103/PRXQuantum.3.030346"
 tags: 
 - dense coding
 - resource theory of asymmetry
@@ -20,7 +22,7 @@ categories:
 - research
 date: '2022-09-29'
 lastmod: '2022-09-29'
-featured: yes
+featured: false
 draft: false
 
 # Featured image
@@ -32,9 +34,13 @@ image:
   preview_only: false
 
 # links:
-url_pdf: https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.3.030346
-url_source: 'http://arxiv.org/abs/2109.12518'
-url_video: 'https://youtu.be/spyMdKPZtjk'
+links:
+  - type: pdf
+    url: "https://journals.aps.org/prxquantum/pdf/10.1103/PRXQuantum.3.030346"
+  - type: source
+    url: "https://arxiv.org/abs/2109.12518"
+  - type: video
+    url: "https://youtu.be/spyMdKPZtjk"
 # url_dataset: ''
 # url_poster: ''
 # url_project: ''
@@ -46,7 +52,8 @@ url_video: 'https://youtu.be/spyMdKPZtjk'
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
-publication: '*PRX Quantum*'
+publication:
+  name: "PRX Quantum"
 publishDate: '2022-09-29'
 publication_types: ['2']
 abstract: "We investigate practical dense coding by imposing locality restrictions on decoders and symmetry restrictions on encoders within the resource theory of asymmetry framework. In this task, the sender Alice and the helper Fred preshare an entangled state. Alice encodes a classical message into the quantum state using a symmetric preserving encoder and sends the encoded state to Bob through a noiseless quantum channel. The receiver Bob and helper Fred are limited to performing quantum measurements satisfying certain locality restrictions to decode the classical message. We are interested in the ultimate dense coding capacity under these constraints. Our contributions are summarized as follows. First, we derive both one-shot and asymptotic optimal achievable transmission rates of the dense coding task under different encoder and decoder combinations. Surprisingly, our results reveal that the transmission rate cannot be improved even when the decoder is relaxed from one-way local operations and classical communication (LOCC) to two-way LOCC, separable measurements, and partial transpose positive measurements of the bipartite system. Second, depending on the class of allowed decoders with certain locality restrictions, we relax the class of encoding operations to superquantum encoders in the general probability theory framework and derive dense coding transmission rates under this setting. For example, when the decoder is fixed to a separable measurement, theoretically, a positive operation is allowed as an encoding operation. Remarkably, even under this superquantum relaxation, the transmission rate still cannot be lifted. This fact highlights the universal validity of our analysis on practical dense coding beyond quantum theory."
@@ -64,4 +71,4 @@ Our results significantly push forward the research of practical dense coding in
 
 ---
 
-Published in [{{< param publication >}}](https://doi.org/{{< param doi >}}).
+Published in [PRX Quantum](https://doi.org/10.1103/PRXQuantum.3.030346).

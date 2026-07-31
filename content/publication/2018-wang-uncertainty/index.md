@@ -8,7 +8,9 @@ authors:
 - admin
 - Nan Wu
 - Fangmin Song
-doi: "10.1103/PhysRevA.98.032329"
+hugoblox:
+  ids:
+    doi: "10.1103/PhysRevA.98.032329"
 tags: 
 - uncertainty relation
 - uncertainty relation with quantum memory
@@ -29,9 +31,13 @@ image:
   preview_only: false
 
 # links:
-url_pdf: "https://arxiv.org/pdf/1807.01047"
-url_source: "https://link.aps.org/doi/10.1103/PhysRevA.98.032329"
-url_slides: 'mum_uncertainty.pdf'
+links:
+  - type: pdf
+    url: "https://arxiv.org/pdf/1807.01047"
+  - type: source
+    url: "https://link.aps.org/doi/10.1103/PhysRevA.98.032329"
+  - type: slides
+    url: "mum_uncertainty.pdf"
 # url_video: ''
 # url_dataset: ''
 # url_poster: ''
@@ -48,5 +54,6 @@ publishDate: '2018-09-26'
 publication_types:
 - '2'
 abstract: "In a work by Berta et al. [Phys. Rev. A 90, 062127 (2014)], uncertainty relations in the presence of quantum memory were formulated for mutually unbiased bases using conditional collision entropy. In this paper, we generalize their results to the mutually unbiased measurements. Our primary result is an equality between the amount of uncertainty for a set of measurements and the amount of entanglement of the measured state, both of which are quantified by the conditional collision entropy. Implications of this equality relation are discussed. We further show that similar equality relations can be obtained for generalized symmetric informationally complete measurements. We also derive an interesting equality for arbitrary orthogonal basis of the space of Hermitian, traceless operators."
-publication: '*Physical Review A*'
+publication:
+  name: "Physical Review A"
 ---
