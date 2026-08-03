@@ -44,7 +44,7 @@
   {{ $isLeadAuthor := eq $adminIndex 0 }}
   {{ if and (ge $adminIndex 0) (lt $adminIndex (len $authorNotes)) }}
     {{ $adminNote := strings.ToLower (strings.TrimSpace (printf "%v" (index $authorNotes $adminIndex))) }}
-    {{ if or (strings.Contains $adminNote "equal contribution") (strings.Contains $adminNote "corresponding") }}
+    {{ if or (strings.Contains $adminNote "Equal Contribution") (strings.Contains $adminNote "corresponding") }}
       {{ $isLeadAuthor = true }}
     {{ end }}
   {{ end }}
@@ -79,9 +79,5 @@
     <a class="{{ $linkClass }}" href="https://scholar.google.com/citations?user=9pDyyUAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
     and
     <a class="{{ $linkClass }}" href="https://arxiv.org/a/wang_k_6.html" target="_blank" rel="noopener">arXiv</a>.
-  </p>
-
-  <p class="text-sm text-gray-600 sm:text-base dark:text-gray-400">
-    (*) indicates equal authorship contribution; (†) indicates corresponding author.
   </p>
 </div>

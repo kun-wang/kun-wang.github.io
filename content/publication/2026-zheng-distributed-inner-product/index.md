@@ -7,6 +7,12 @@ authors:
   - Xutao Yu
   - Ping Xu
   - Zaichen Zhang
+author_notes:
+  - ""
+  - "Corresponding Author"
+  - ""
+  - ""
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.1038/s41534-026-01247-6"

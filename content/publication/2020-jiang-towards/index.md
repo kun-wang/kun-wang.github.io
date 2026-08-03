@@ -15,10 +15,16 @@ authors:
 - Shining Zhu
 - Xiaosong Ma
 author_notes:
-- "Equal contribution"
-- "Equal contribution"
-- "Equal contribution"
-- "Equal contribution"
+- "Equal Contribution"
+- "Equal Contribution"
+- "Equal Contribution"
+- "Equal Contribution"
+- ""
+- ""
+- ""
+- ""
+- ""
+- ""
 hugoblox:
   ids:
     doi: "10.1038/s41534-020-00317-7"

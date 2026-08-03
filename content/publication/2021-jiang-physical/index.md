@@ -9,8 +9,9 @@ authors:
 - admin
 - Xin Wang
 author_notes:
-- "Equal contribution"
-- "Equal contribution"
+- "Equal Contribution"
+- "Equal Contribution"
+- ""
 hugoblox:
   ids:
     doi: "10.22331/q-2021-12-07-600"

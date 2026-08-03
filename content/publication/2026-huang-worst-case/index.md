@@ -5,6 +5,10 @@ authors:
   - Zhenyuan Huang
   - admin
   - Ping Xu
+author_notes:
+  - ""
+  - "Corresponding Author"
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.48550/arXiv.2605.14256"

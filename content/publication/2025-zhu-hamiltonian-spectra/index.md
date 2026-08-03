@@ -15,6 +15,20 @@ authors:
   - Kaikai Zhang
   - admin
   - Ping Xu
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1021/acs.jctc.4c01601"

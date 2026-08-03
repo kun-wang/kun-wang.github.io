@@ -4,6 +4,9 @@ summary: "Symmetry reduces the verification of broad classes of entangled measur
 authors:
   - admin
   - Masahito Hayashi
+author_notes:
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.48550/arXiv.2606.21355"

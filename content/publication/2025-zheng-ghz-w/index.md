@@ -6,6 +6,11 @@ authors:
   - Ping Xu
   - admin
   - Zaichen Zhang
+author_notes:
+  - ""
+  - ""
+  - "Corresponding Author"
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.1007/s11432-024-4515-1"

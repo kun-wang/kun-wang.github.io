@@ -8,6 +8,10 @@ authors:
 - Masahito Hayashi
 - Kun Fang
 - admin
+author_notes:
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1109/TIT.2021.3064009"

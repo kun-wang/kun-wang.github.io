@@ -11,6 +11,13 @@ authors:
 - Ping Xu
 - Haixing Hu
 - Fangmin Song
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
 tags: 
 - quantum walks
 - grover walk with absorbing boundaries

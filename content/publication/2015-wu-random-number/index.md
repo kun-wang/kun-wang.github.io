@@ -7,6 +7,12 @@ authors:
   - Haixing Hu
   - Fangmin Song
   - Xiangdong Li
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1117/12.2183338"

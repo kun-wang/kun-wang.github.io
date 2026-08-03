@@ -3,6 +3,8 @@ title: "Adaptive Stabilizer State Fidelity Certification"
 summary: "An adaptive sequence of stabilizer gauges returns a certified fidelity interval, tightens it monotonically, and can outperform full stabilizer coverage for structured noise."
 authors:
   - admin
+author_notes:
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.48550/arXiv.2605.29820"

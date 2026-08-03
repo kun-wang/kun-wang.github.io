@@ -15,6 +15,14 @@ authors:
 - Yu-Ao Chen
 - admin
 - Xin Wang
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1103/PRXQuantum.5.020357"

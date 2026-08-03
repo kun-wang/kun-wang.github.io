@@ -8,6 +8,13 @@ authors:
   - Zaichen Zhang
   - Ping Xu
   - admin
+author_notes:
+  - ""
+  - ""
+  - ""
+  - "Corresponding Author"
+  - ""
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.1103/jkf7-wfcn"

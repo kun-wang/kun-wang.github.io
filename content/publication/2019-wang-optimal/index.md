@@ -7,6 +7,9 @@ summary: "This work completely characterizes optimal local verification of any t
 authors:
 - admin
 - Masahito Hayashi
+author_notes:
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1103/PhysRevA.100.032315"

@@ -5,6 +5,10 @@ authors:
   - Zhiping Liu
   - admin
   - Xin Wang
+author_notes:
+  - ""
+  - "Corresponding Author"
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.1103/l8tq-hhxk"

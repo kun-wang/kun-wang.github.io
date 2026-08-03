@@ -8,6 +8,10 @@ authors:
 - admin
 - Nan Wu
 - Fangmin Song
+author_notes:
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1103/PhysRevA.98.032329"

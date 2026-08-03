@@ -9,6 +9,14 @@ authors:
   - Kaikai Zhang
   - admin
   - Ping Xu
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1007/s11433-025-2628-2"

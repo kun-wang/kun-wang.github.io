@@ -5,6 +5,10 @@ authors:
   - admin
   - Nan Wu
   - Fangmin Song
+author_notes:
+  - ""
+  - ""
+  - ""
 date: '2015-01-01'
 lastmod: '2015-01-01'
 featured: false

@@ -7,6 +7,9 @@ summary: ''
 authors:
 - admin
 - Masahito Hayashi
+author_notes:
+  - ""
+  - ""
 hugoblox:
   ids:
     doi: "10.1109/TIT.2021.3060452"

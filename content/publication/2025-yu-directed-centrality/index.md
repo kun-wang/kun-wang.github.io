@@ -9,6 +9,14 @@ authors:
   - Yuxing Du
   - admin
   - Ping Xu
+author_notes:
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - "Corresponding Author"
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.1103/sv7q-gknn"

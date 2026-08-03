@@ -7,6 +7,12 @@ authors:
   - Yan Wang
   - admin
   - Ping Xu
+author_notes:
+  - ""
+  - ""
+  - ""
+  - "Corresponding Author"
+  - "Corresponding Author"
 hugoblox:
   ids:
     doi: "10.48550/arXiv.2606.28775"
