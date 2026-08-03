@@ -10,9 +10,27 @@ sections:
     content:
       username: admin
       text: ""
+      education_intro: |
+        I received my bachelor's degree and Ph.D. from Nanjing University in 2013 and 2019, respectively,
+        under the supervision of Prof. [Fangmin Song](https://cs.nju.edu.cn/58/24/c2639a153636/page.htm).
+
+        In 2018, I visited the Southern University of Science and Technology
+        under the supervision of Prof. [Masahito Hayashi](https://mhayashi.info/),
+        supported by the Program B for Outstanding Ph.D. Candidate of Nanjing University.
+
+        In 2017, I visited the University of Technology Sydney under the
+        supervision of Prof. [Runyao Duan](https://profiles.uts.edu.au/Runyao.Duan),
+        supported by the China Scholarship Council.
+
       headings:
         about: Biography
     design:
+      spacing:
+        padding:
+          - "1rem"
+          - "0"
+          - "0"
+          - "0"
       avatar:
         size: large
         shape: circle
@@ -24,40 +42,6 @@ sections:
           style: orbs
           intensity: subtle
 
-  - block: resume-experience
-    id: experience
-    content:
-      username: admin
-    design:
-      date_format: "Jan 2006"
-      is_education_first: false
-
-  - block: focus-areas
-    id: research
-    content:
-      title: Research
-      subtitle: Four connected directions toward reliable and scalable quantum information processing
-      text: "My work combines rigorous quantum information theory with methods designed for realistic devices and distributed platforms."
-      items:
-        - name: Photonic Quantum Computing
-          description: Photonic algorithms and computational methods for graph problems, Hamiltonian analysis, and scalable quantum information processing.
-          icon: hero/sparkles
-          gradient: from-sky-500 to-cyan-500
-        - name: Quantum Characterization, Verification, and Validation
-          description: Efficient protocols for certifying quantum states, code spaces, processes, measurements, and computing platforms.
-          icon: hero/check-badge
-          gradient: from-cyan-500 to-blue-600
-        - name: Distributed Quantum Estimation
-          description: Sample-efficient methods for comparing states and channels held on separate quantum platforms using practical randomized measurements.
-          icon: hero/globe-alt
-          gradient: from-blue-500 to-violet-600
-        - name: Quantum Information Theory
-          description: Operational foundations of quantum communication, entanglement, resource theories, and quantum error processing.
-          icon: hero/academic-cap
-          gradient: from-violet-500 to-indigo-600
-    design:
-      layout: cards
-
   - block: news-list
     id: news
     content:
@@ -65,20 +49,13 @@ sections:
       file: content/news-list.dat
       count: 5
       archive_url: /news/
-
-  - block: collection
-    id: featured
-    content:
-      title: Research Highlights
-      text: "A curated selection spanning quantum communication, verification, error mitigation, distributed estimation, and photonic algorithms."
-      count: 6
-      filters:
-        folders:
-          - publication
-        featured_only: true
     design:
-      view: article-grid
-      columns: 2
+      spacing:
+        padding:
+          - "3rem"
+          - "0"
+          - "0"
+          - "0"
 
   - block: collection
     id: publications
@@ -95,6 +72,12 @@ sections:
         link: publication/
     design:
       view: citation
+      spacing:
+        padding:
+          - "4rem"
+          - "0"
+          - "0"
+          - "0"
 
   - block: collection
     id: software
@@ -106,7 +89,13 @@ sections:
           - softwares
     design:
       view: article-grid
-      columns: 2
+      columns: 1
+      spacing:
+        padding:
+          - "4rem"
+          - "0"
+          - "0"
+          - "0"
 
   - block: collection
     id: posts
@@ -119,4 +108,10 @@ sections:
     design:
       view: article-grid
       columns: 2
+      spacing:
+        padding:
+          - "4rem"
+          - "0"
+          - "0"
+          - "0"
 ---

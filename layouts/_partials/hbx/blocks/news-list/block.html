@@ -14,20 +14,28 @@
   {{ end }}
 {{ end }}
 
-<div class="mx-auto max-w-5xl px-6">
-  <h2 class="mb-10 text-center text-3xl font-bold text-gray-900 dark:text-white">
+<div class="mx-auto flex max-w-prose flex-col items-center justify-center gap-3 px-6 md:px-0">
+  <h2 class="text-3xl font-bold text-gray-900 dark:text-white">
     {{ $title | emojify | $page.RenderString }}
   </h2>
-  <div class="news-list space-y-5 text-lg text-gray-700 dark:text-gray-200">
-    {{ range first $count $items }}
-      <article class="rounded-xl border border-slate-200/80 bg-white/80 p-5 shadow-sm backdrop-blur dark:border-slate-700 dark:bg-slate-900/70">
-        {{ . | emojify | $page.RenderString }}
-      </article>
-    {{ end }}
+</div>
+
+<div class="flex flex-col items-center px-6">
+  <div class="container mt-16 w-full max-w-3xl">
+    <div class="news-list flex flex-col space-y-3">
+      {{ range first $count $items }}
+        <article class="news-list-item" style="margin-bottom: 1rem">
+          {{ . | emojify | $page.RenderString }}
+        </article>
+      {{ end }}
+    </div>
   </div>
-  <div class="mt-8 text-center">
-    <a class="font-semibold text-primary-600 hover:text-primary-700 dark:text-primary-400" href="{{ $archiveURL | relURL }}">
-      See all news →
+</div>
+
+<div class="container mx-auto max-w-screen-lg px-8 xl:px-5">
+  <div class="mt-10 flex justify-center">
+    <a class="relative inline-flex items-center gap-1 rounded-md border border-gray-300 bg-white px-3 py-2 pl-4 text-sm font-medium text-gray-500 hover:bg-gray-50 focus:z-20 dark:border-gray-500 dark:bg-gray-800 dark:text-gray-300" href="{{ $archiveURL | relURL }}">
+      <span>See all news</span>
     </a>
   </div>
 </div>

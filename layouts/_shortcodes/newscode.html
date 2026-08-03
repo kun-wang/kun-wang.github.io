@@ -7,9 +7,9 @@
     {{ $items = $items | append . }}
   {{ end }}
 {{ end }}
-<div class="news-list space-y-5">
+<div class="news-list flex flex-col space-y-3">
   {{ range first $limit $items }}
-    <article class="rounded-xl border border-slate-200/80 bg-white/80 p-5 shadow-sm dark:border-slate-700 dark:bg-slate-900/70">
+    <article class="news-list-item" style="margin-bottom: 1rem">
       {{ . | markdownify }}
     </article>
   {{ end }}

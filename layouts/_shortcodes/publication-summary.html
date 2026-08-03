@@ -1,0 +1,87 @@
+{{ $journalCount := 0 }}
+{{ $preprintCount := 0 }}
+{{ $leadAuthorCount := 0 }}
+{{ $prlCount := 0 }}
+{{ $prxQuantumCount := 0 }}
+{{ $ieeeTITCount := 0 }}
+{{ $npjQIcount := 0 }}
+{{ $publicationSection := site.GetPage "section" "publication" }}
+{{ $publicationPages := $publicationSection.RegularPages }}
+
+{{ range $publicationPages }}
+  {{ $publicationName := "" }}
+  {{ with .Params.publication }}
+    {{ if reflect.IsMap . }}
+      {{ with index . "name" }}{{ $publicationName = printf "%v" . }}{{ end }}
+    {{ else }}
+      {{ $publicationName = printf "%v" . }}
+    {{ end }}
+  {{ end }}
+  {{ $publicationNameLower := strings.ToLower $publicationName }}
+
+  {{ $publicationTypes := .Params.publication_types | default (slice) }}
+  {{ $isPreprint := or (in $publicationTypes "3") (strings.Contains $publicationNameLower "arxiv preprint") }}
+  {{ $isJournal := and (in $publicationTypes "2") (not $isPreprint) }}
+
+  {{ if $isPreprint }}{{ $preprintCount = add $preprintCount 1 }}{{ end }}
+  {{ if $isJournal }}
+    {{ $journalCount = add $journalCount 1 }}
+    {{ if strings.Contains $publicationNameLower "physical review letters" }}{{ $prlCount = add $prlCount 1 }}{{ end }}
+    {{ if strings.Contains $publicationNameLower "prx quantum" }}{{ $prxQuantumCount = add $prxQuantumCount 1 }}{{ end }}
+    {{ if strings.Contains $publicationNameLower "ieee transactions on information theory" }}{{ $ieeeTITCount = add $ieeeTITCount 1 }}{{ end }}
+    {{ if strings.Contains $publicationNameLower "npj quantum information" }}{{ $npjQIcount = add $npjQIcount 1 }}{{ end }}
+  {{ end }}
+
+  {{ $authors := .Params.authors | default (slice) }}
+  {{ $authorNotes := .Params.author_notes | default (slice) }}
+  {{ $adminIndex := -1 }}
+  {{ range $index, $author := $authors }}
+    {{ if eq (strings.ToLower (strings.TrimSpace (printf "%v" $author))) "admin" }}
+      {{ $adminIndex = $index }}
+    {{ end }}
+  {{ end }}
+
+  {{ $isLeadAuthor := eq $adminIndex 0 }}
+  {{ if and (ge $adminIndex 0) (lt $adminIndex (len $authorNotes)) }}
+    {{ $adminNote := strings.ToLower (strings.TrimSpace (printf "%v" (index $authorNotes $adminIndex))) }}
+    {{ if or (strings.Contains $adminNote "equal contribution") (strings.Contains $adminNote "corresponding") }}
+      {{ $isLeadAuthor = true }}
+    {{ end }}
+  {{ end }}
+  {{ if $isLeadAuthor }}{{ $leadAuthorCount = add $leadAuthorCount 1 }}{{ end }}
+{{ end }}
+
+{{ $highlightClass := "publication-highlight-number inline-flex min-w-8 items-center justify-center rounded-md bg-primary-100 px-2 py-0.5 font-bold text-primary-700 dark:bg-primary-900/50 dark:text-primary-300" }}
+{{ $linkClass := "font-semibold text-primary-700 underline decoration-primary-300 underline-offset-4 transition-colors hover:text-primary-900 dark:text-primary-300 dark:hover:text-primary-100" }}
+{{ $prlPaperLabel := cond (eq $prlCount 1) "paper" "papers" }}
+{{ $prxQuantumPaperLabel := cond (eq $prxQuantumCount 1) "paper" "papers" }}
+{{ $ieeeTITpaperLabel := cond (eq $ieeeTITCount 1) "paper" "papers" }}
+{{ $npjQIPaperLabel := cond (eq $npjQIcount 1) "paper" "papers" }}
+
+<div class="not-prose mb-12 space-y-5 text-base leading-relaxed text-gray-800 sm:text-lg dark:text-gray-200">
+  <p>
+    I have <span class="{{ $highlightClass }}">{{ $journalCount }}</span> papers published in refereed journals and
+    <span class="{{ $highlightClass }}">{{ $preprintCount }}</span> preprint papers under review.
+    Among these, I am the (co)first or corresponding author of
+    <span class="{{ $highlightClass }}">{{ $leadAuthorCount }}</span> papers.
+  </p>
+
+  <p>
+    In particular, I have published
+    <span class="{{ $highlightClass }}">{{ $prlCount }}</span> {{ $prlPaperLabel }} in <strong>Physical Review Letters</strong> (premier journal in physics),
+    <span class="{{ $highlightClass }}">{{ $prxQuantumCount }}</span> {{ $prxQuantumPaperLabel }} in <strong>PRX Quantum</strong> (premier journal in quantum information science),
+    <span class="{{ $highlightClass }}">{{ $ieeeTITCount }}</span> {{ $ieeeTITpaperLabel }} in <strong>IEEE Transactions on Information Theory</strong> (premier journal in information theory), and
+    <span class="{{ $highlightClass }}">{{ $npjQIcount }}</span> {{ $npjQIPaperLabel }} in <strong>npj Quantum Information</strong> (a top journal in quantum information).
+  </p>
+
+  <p>
+    My publications are also available on
+    <a class="{{ $linkClass }}" href="https://scholar.google.com/citations?user=9pDyyUAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+    and
+    <a class="{{ $linkClass }}" href="https://arxiv.org/a/wang_k_6.html" target="_blank" rel="noopener">arXiv</a>.
+  </p>
+
+  <p class="text-sm text-gray-600 sm:text-base dark:text-gray-400">
+    (*) indicates equal authorship contribution; (†) indicates corresponding author.
+  </p>
+</div>

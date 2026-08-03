@@ -2,7 +2,7 @@ hugoblox:
   schema: "2.0"
 
   identity:
-    name: "Kun Wang"
+    name: "Kun WANG"
     organization: "National University of Defense Technology"
     type: person
     tagline: "Photonic quantum computing, quantum verification, and quantum information"
@@ -67,7 +67,7 @@ hugoblox:
       allow_commercial: false
 
   seo:
-    title: ""
+    title: "Kun WANG"
     location:
       address:
         street: ""

@@ -14,3 +14,5 @@ banner:
   caption: ''
   image: ''
 ---
+
+{{< publication-summary >}}

@@ -9,3 +9,32 @@
 .news-list p {
   margin: 0;
 }
+
+/* Keep a consistent 4rem rhythm around homepage section headings. */
+#publications > .home-section-bg + div > .mb-6,
+#software > .home-section-bg + div > .mb-6,
+#posts > .home-section-bg + div > .mb-6 {
+  margin-bottom: 0;
+}
+
+#publications > .home-section-bg + div + div > .mt-16 {
+  margin-top: 4rem !important;
+}
+
+#publications > :last-child {
+  padding-bottom: 0 !important;
+}
+
+#software > .home-section-bg + div + div > .container,
+#posts > .home-section-bg + div + div > .container {
+  padding-top: 4rem !important;
+  padding-bottom: 0 !important;
+}
+
+/* A single software entry should occupy the full main content column. */
+#software > .home-section-bg + div + div > .container {
+  width: 100%;
+  max-width: 48rem !important;
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
