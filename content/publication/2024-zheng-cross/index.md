@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1038/s41534-023-00797-3"
-tags: 
+topics: [Verification and characterization, Distributed estimation and learning]
+tags:
 - quantum estimation
 - noisy intermediate-scale quantum
 - QCVV
@@ -41,9 +42,13 @@ image:
 
 # Links
 links:
+  - type: preprint
+    label: arXiv
+    url: "https://arxiv.org/abs/2303.13911"
   - type: pdf
     url: "https://www.nature.com/articles/s41534-023-00797-3.pdf"
   - type: source
+    label: Publisher
     url: "https://www.nature.com/articles/s41534-023-00797-3"
   - type: project
     url: "https://pypi.org/project/qcompute-qep/"
@@ -59,7 +64,7 @@ links:
 #   Otherwise, set `projects = []`.
 projects: [qep]
 publication:
-  name: "npj Quantum Information"
+  name: "npj Quantum Information 10, 4"
 publishDate: '2024-01-03'
 publication_types:
 - '2'

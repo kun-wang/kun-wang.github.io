@@ -1,0 +1,35 @@
+{{/* Conceptual sketches only. Each accompanying paragraph gives the result. */}}
+<svg class="research-diagram" aria-hidden="true" viewBox="0 0 224 70" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  {{ if eq . "communication" }}
+    <path d="M38 46V22H97m30 0h59v24" stroke-dasharray="4 4"/>
+    <g class="accent"><circle cx="105" cy="22" r="11"/><circle cx="119" cy="22" r="11"/></g>
+    <circle cx="38" cy="52" r="8"/><circle cx="186" cy="52" r="8"/>
+    <path d="M46 52h46m40 0h45m-6-5 6 5-6 5"/>
+    <rect class="tinted" x="92" y="41" width="40" height="22" rx="4"/>
+    <path d="M99 52q6-13 13 0t13 0"/>
+  {{ else if eq . "photons" }}
+    <path d="M16 36q7-20 14 0t14 0t14 0t14 0M81 16v40q37-20 0-40Z"/>
+    <path d="M105 36h23m-5-5 5 5-5 5"/>
+    <path d="M143 14v42h66"/>
+    <g class="accent" stroke-width="5"><path d="M152 53V24m11 29V33m11 20V41m11 12v-5m11 5v-2"/></g>
+    <path d="M180 12v48" stroke-dasharray="3 4"/>
+  {{ else if eq . "memory" }}
+    <path d="M12 22h200M12 50h200"/>
+    {{ range slice 33 98 163 }}
+      <rect class="tinted" x="{{ . }}" y="8" width="28" height="28" rx="4"/>
+      <text x="{{ add . 14 }}" y="27" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" font-style="italic">U</text>
+    {{ end }}
+    <g class="accent"><rect x="66" y="41" width="27" height="18" rx="3"/><rect x="131" y="41" width="27" height="18" rx="3"/>
+      <path d="M79 22v19m66-19v19"/><circle cx="79" cy="22" r="2" fill="currentColor"/><circle cx="145" cy="22" r="2" fill="currentColor"/></g>
+  {{ else if eq . "comparison" }}
+    {{ range slice 15 161 }}
+      <g transform="translate({{ . }} 13)">
+        <rect class="tinted" width="48" height="44" rx="6"/>
+        <path d="M10 29a14 14 0 0 1 28 0M24 29l8-10"/>
+        <circle cx="24" cy="29" r="2" fill="currentColor"/>
+      </g>
+    {{ end }}
+    <path d="M64 35h31m-6-5 6 5-6 5m71-5h-31m6-5-6 5 6 5" stroke-dasharray="3 3"/>
+    <g class="accent"><path d="M102 30h20m-20 10h20"/><circle cx="112" cy="35" r="16"/></g>
+  {{ end }}
+</svg>

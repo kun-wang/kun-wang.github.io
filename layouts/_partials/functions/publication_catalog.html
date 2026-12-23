@@ -1,0 +1,8 @@
+{{/* Include proceedings that were originally published under /conferences/. */}}
+{{ $items := (where site.RegularPages "Section" "in" (slice "publication" "conferences")).ByDate.Reverse }}
+{{ $groups := slice }}
+{{ range slice (dict "id" "2" "label" "Journal Articles") (dict "id" "3" "label" "Preprints") (dict "id" "1" "label" "Conference Contributions") }}
+  {{ $pages := where $items "Params.publication_types" "intersect" (slice .id) }}
+  {{ $groups = $groups | append (dict "label" .label "papers" $pages) }}
+{{ end }}
+{{ return (dict "papers" $items "groups" $groups) }}

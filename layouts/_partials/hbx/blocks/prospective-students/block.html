@@ -1,0 +1,15 @@
+{{ $content := .wcBlock.content }}
+<div class="student-section">
+  <h2 class="text-3xl font-bold text-gray-900 dark:text-white">{{ $content.title }}</h2>
+  <p>{{ $content.text }}</p>
+  <div class="research-links">
+    {{ with site.GetPage $content.page }}
+      <a href="{{ .RelPermalink }}" lang="zh-Hans">硕士生与博士生申请指南</a>
+    {{ else }}
+      {{ errorf "Missing graduate application page %s" $content.page }}
+    {{ end }}
+    {{ range where hugo.Data.authors.admin.links "label" "Email" }}
+      <a href="{{ .url }}">{{ strings.TrimPrefix "mailto:" .url }}</a>
+    {{ end }}
+  </div>
+</div>

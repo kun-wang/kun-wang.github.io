@@ -16,18 +16,18 @@ postnominals:
 role: Associate Researcher
 
 bio: |
-
   I am an Associate Researcher and Outstanding Young Talent
-  in the College of Computer Science and Technology, National University of Defense Technology (NUDT).
+  at the College of Computer Science and Technology, National University of Defense Technology (NUDT), in Changsha, China.
 
-  My research develops practical foundations for reliable and scalable quantum
-  information processing. I work across photonic quantum computing, quantum
-  characterization, verification and validation, distributed quantum
-  estimation, and quantum information theory.
+  I study how entanglement, memory and measurement choices affect what quantum
+  devices can do. In quantum communication, I ask when sharing an entangled
+  state lets two parties send more classical information through a noisy channel.
+  In quantum verification, I develop ways to test optical states and measurements
+  and to compare devices in separate laboratories using local data.
 
   Before joining NUDT, I was a Senior Researcher at the Institute for Quantum
   Computing, Baidu Research, from 2020 to 2023. I led the development of the
-  Quantum Error Processing ([QEP](https://quantum-hub.baidu.com/qep/tutorial-overview))
+  Quantum Error Processing ([QEP](/softwares/qep/))
   toolkit for characterizing, mitigating, and correcting errors in quantum devices through software. 
   I received the Shenzhen Industrial Development and Innovation Talent Award in 2023.
 
@@ -47,7 +47,7 @@ links:
     url: https://scholar.google.com/citations?user=9pDyyUAAAAAJ&hl=en
     label: Google Scholar
   - icon: academicons/arxiv
-    url: https://arxiv.org/a/wang_k_6
+    url: https://arxiv.org/a/wang_k_6.html
     label: arXiv
   - icon: academicons/orcid
     url: https://orcid.org/0000-0001-5289-4577
@@ -57,10 +57,11 @@ links:
     label: GitHub
 
 interests:
+  - Quantum Information Theory and Communication
+  - Quantum Characterization, Verification and Validation
+  - Distributed Quantum Estimation and Learning
+  - Continuous-Variable Quantum Information
   - Photonic Quantum Computing
-  - Quantum Characterization, Verification, and Validation
-  - Distributed Quantum Estimation
-  - Quantum Information Theory
 
 education:
   - degree: PhD in Computer Science
@@ -96,7 +97,7 @@ experience:
     end: 2023-12-29
     summary: |
       Researched quantum error processing and led the development of the
-      [QEP](https://quantum-hub.baidu.com/qep/tutorial-overview) toolkit for
+      [QEP](/softwares/qep/) toolkit for
       manipulating errors in quantum devices using software solutions.
   - role: Postdoc
     org: Shenzhen Institute for Quantum Science and Engineering, SUSTech

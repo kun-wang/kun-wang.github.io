@@ -18,7 +18,11 @@ author_notes:
   - ""
   - ""
   - ""
-tags: 
+hugoblox:
+  ids:
+    doi: "10.1007/s11128-016-1353-5"
+topics: [Quantum algorithms and walks]
+tags:
 - quantum walks
 - grover walk with absorbing boundaries
 - absorbing probabilities
@@ -42,6 +46,7 @@ links:
   - type: pdf
     url: "https://arxiv.org/pdf/1601.08122"
   - type: source
+    label: Publisher
     url: "https://link.springer.com/article/10.1007/s11128-016-1353-5"
 # url_video: ''
 # url_dataset: ''
@@ -58,7 +63,7 @@ links:
 projects: []
 publishDate: '2016-06-07'
 publication:
-  name: "Quantum Information Processing"
+  name: "Quantum Information Processing 15, 3573–3597"
 publication_types:
 - '2'
 abstract: "In this paper, we study Grover walks on a line with one and two absorbing boundaries. In particular, we present some results for the absorbing probabilities in both a semi-finite and finite line. Analytical expressions for these absorbing probabilities are presented by using the combinatorial approach. These results are perfectly matched with numerical simulations. We show that the behavior of Grover walks on a line with absorbing boundaries is strikingly different from that of classical walks and that of Hadamard walks."

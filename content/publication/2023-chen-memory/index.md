@@ -17,7 +17,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1103/PhysRevResearch.7.013003"
-tags: 
+topics: [Verification and characterization]
+tags:
 - quantum verification
 - quantum memory
 - QCVV
@@ -40,9 +41,8 @@ image:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2312.11066"
-  - type: source
-    url: "https://doi.org/10.1103/PhysRevResearch.7.013003"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2312.11066"
 # url_dataset: ''
 # url_poster: ''

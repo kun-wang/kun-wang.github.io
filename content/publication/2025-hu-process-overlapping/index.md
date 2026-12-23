@@ -22,15 +22,13 @@ date: '2025-06-17'
 lastmod: '2025-06-17'
 featured: false
 draft: false
+topics: [Verification and characterization]
 tags:
   - quantum process tomography
   - quantum characterization
   - experiment
 categories:
   - research
-links:
-  - type: source
-    url: "https://doi.org/10.1103/jkf7-wfcn"
 projects: []
 publishDate: '2025-06-17'
 publication_types:

@@ -13,6 +13,7 @@ date: '2015-01-01'
 lastmod: '2015-01-01'
 featured: false
 draft: false
+topics: [Computability]
 tags:
   - computability
   - decision problems

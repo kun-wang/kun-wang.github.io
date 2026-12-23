@@ -28,7 +28,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1038/s41534-020-00317-7"
-tags: 
+topics: [Verification and characterization, Photonic quantum computing]
+tags:
 - quantum state verification
 - local measurement 
 - adaptive measurement
@@ -49,9 +50,13 @@ image:
 
 # links:
 links:
+  - type: preprint
+    label: arXiv
+    url: "https://arxiv.org/abs/2002.00640"
   - type: pdf
     url: "https://www.nature.com/articles/s41534-020-00317-7.pdf"
   - type: source
+    label: Publisher
     url: "https://www.nature.com/articles/s41534-020-00317-7"
 # url_video: 'https://youtu.be/spyMdKPZtjk'
 # url_dataset: ''
@@ -67,7 +72,7 @@ links:
 #   Otherwise, set `projects = []`.
 projects: []
 publication:
-  name: "npj Quantum Information"
+  name: "npj Quantum Information 6, 90"
 publishDate: '2020-10-27'
 publication_types:
 - '2'

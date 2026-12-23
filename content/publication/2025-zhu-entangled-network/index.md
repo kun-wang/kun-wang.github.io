@@ -24,15 +24,13 @@ date: '2025-04-01'
 lastmod: '2025-04-01'
 featured: false
 draft: false
+topics: [Quantum communication, Photonic quantum computing]
 tags:
   - photonic quantum networks
   - entanglement
   - integrated photonics
 categories:
   - research
-links:
-  - type: source
-    url: "https://doi.org/10.1007/s11433-025-2628-2"
 projects: []
 publishDate: '2025-04-01'
 publication_types:

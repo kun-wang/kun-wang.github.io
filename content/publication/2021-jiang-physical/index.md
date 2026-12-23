@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.22331/q-2021-12-07-600"
-tags: 
+topics: [Quantum error mitigation]
+tags:
 - quantum error mitigation
 - quasiprobability decomposition
 - physical implementability
@@ -38,8 +39,9 @@ image:
 # links:
 links:
   - type: pdf
-    url: "https://quantum-journal.org/papers/q-2021-12-07-600/"
-  - type: source
+    url: "https://arxiv.org/pdf/2012.10959"
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2012.10959"
 # url_dataset: ''
 # url_poster: ''
@@ -54,7 +56,7 @@ links:
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 publication:
-  name: "Quantum"
+  name: "Quantum 5, 600"
 projects: []
 publishDate: '2021-12-07'
 publication_types:

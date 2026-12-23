@@ -10,6 +10,141 @@
   margin: 0;
 }
 
+/* Keep the site's colour picker and dark mode in sync with the new sections. */
+:root {
+  --paper-link: var(--color-primary-700, #0369a1);
+  --paper-line: color-mix(in srgb, currentColor 18%, transparent);
+  --paper-subtle: color-mix(in srgb, currentColor 78%, transparent);
+}
+
+.dark {
+  --paper-link: var(--color-primary-300, #7dd3fc);
+  color-scheme: dark;
+}
+
+.resume-biography .avatar-wrapper,
+.resume-biography .avatar {
+  max-width: 100%;
+  height: auto !important;
+  aspect-ratio: 1;
+}
+
+.resume-biography .avatar-wrapper { width: min(100%, 17rem) !important; }
+.resume-biography .bio-text { text-wrap: pretty; }
+
+.research-section, .student-section, .pub-index {
+  max-width: 54rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  line-height: 1.65;
+}
+
+.research-section { max-width: 64rem; }
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 3rem;
+  margin-top: 2.25rem;
+}
+
+.research-grid article {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--paper-line);
+  padding-top: 1.5rem;
+}
+
+.research-grid h3, .pub-list-item h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.research-diagram { width: 12rem; margin: 0 auto 1.25rem; color: var(--paper-link); }
+.research-diagram .tinted { fill: currentColor; fill-opacity: .08; }
+.research-diagram .accent { color: #0f766e; }
+.dark .research-diagram .accent { color: #5eead4; }
+.research-grid p, .student-section p { margin: .7rem 0 1rem; }
+.research-links, .pub-profiles, .citation-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem 1.25rem;
+}
+.research-links { margin-top: auto; }
+.student-section {
+  max-width: 48rem;
+  padding: 1.8rem 2rem;
+  background: color-mix(in srgb, var(--paper-link) 6%, transparent);
+  border-left: 3px solid var(--paper-link);
+}
+.news-list a, .research-links a, .pub-profiles a, .pub-list-item h3 a:hover {
+  color: var(--paper-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.research-links a, .pub-profiles a { font-weight: 600; }
+.news-list a:hover, .research-links a:hover, .pub-profiles a:hover { text-decoration-thickness: 2px; }
+.news-list-item { line-height: 1.65; overflow-wrap: anywhere; }
+
+.pub-index { padding-block: 3rem; }
+.pub-totals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) 1.4fr;
+  gap: 1rem;
+  margin-block: 2rem 1rem;
+  border-block: 1px solid var(--paper-line);
+  padding-block: 1.1rem;
+}
+.pub-totals div { display: flex; flex-direction: column-reverse; justify-content: end; }
+.pub-totals dt { font-size: .9rem; line-height: 1.35; }
+.pub-totals dd { font-size: 1.8rem; font-weight: 700; color: var(--paper-link); }
+.pub-venues { font-size: .94rem; }
+.pub-venues span { display: inline-block; max-width: 100%; }
+.pub-profiles { margin-top: .6rem; }
+#paper-filters:not([hidden]) {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: .8rem 1rem;
+  margin-block: 2rem;
+}
+#paper-filters label { display: grid; gap: .25rem; max-width: 100%; font-weight: 600; font-size: .9rem; }
+#paper-filters select, #paper-filters button {
+  font-size: 1rem;
+  font-weight: 400;
+  min-height: 2.7rem;
+  min-width: 0;
+  padding: .4rem .7rem;
+  border: 1px solid color-mix(in srgb, currentColor 36%, transparent);
+  border-radius: .35rem;
+  cursor: pointer;
+}
+#paper-filters select { background: Canvas; color: CanvasText; }
+#paper-filters button:hover { color: var(--paper-link); }
+#paper-filters output { align-self: end; padding: .5rem 0; }
+.pub-group { margin-block: 2.5rem; scroll-margin-top: 6rem; }
+.pub-group h2 { margin-bottom: .4rem; }
+.pub-entry, #publications .pub-list-item {
+  border-top: 1px solid var(--paper-line);
+  padding-block: 1.25rem;
+}
+.pub-list-item .li-cite-author { margin-block: .35rem .25rem; }
+.pub-list-item .citation-source { color: var(--paper-subtle); font-size: .94rem; }
+.pub-list-item h3 a { text-decoration: none; }
+.pub-list-item .citation-source a { color: var(--paper-link); font-weight: 600; }
+.pub-list-item .author-notes { vertical-align: middle; }
+
+@media (max-width: 44rem) {
+  .research-grid { grid-template-columns: 1fr; }
+  .student-section { margin-inline: 1.25rem; padding: 1.25rem; }
+  .pub-totals { grid-template-columns: repeat(2, 1fr); }
+  #paper-filters label:first-child { width: 100%; }
+  .pub-index { padding-block: 1.5rem; }
+}
+
 /* Keep a consistent 4rem rhythm around homepage section headings. */
 #publications > .home-section-bg + div > .mb-6,
 #software > .home-section-bg + div > .mb-6,

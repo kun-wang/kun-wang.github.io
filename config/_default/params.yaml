@@ -5,8 +5,8 @@ hugoblox:
     name: "Kun WANG"
     organization: "National University of Defense Technology"
     type: person
-    tagline: "Photonic quantum computing, quantum verification, and quantum information"
-    description: "Kun Wang's academic website on photonic quantum computing, quantum characterization, verification, validation, and quantum information theory."
+    tagline: "Quantum information, communication and verification"
+    description: "Kun Wang's research at NUDT on quantum communication, verification, distributed estimation, continuous-variable systems and photonic quantum computing."
     social:
       twitter: ""
 
@@ -100,8 +100,8 @@ hugoblox:
     enable: true
     suggestions:
       - Quantum verification
-      - Photonic quantum computing
-      - Quantum information
+      - Continuous-variable
+      - Quantum memory
     quick_actions: []
 
   comments:

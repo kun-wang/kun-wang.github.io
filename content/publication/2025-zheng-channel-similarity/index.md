@@ -1,6 +1,6 @@
 ---
 title: "Optimal Distributed Similarity Estimation of Quantum Channels"
-summary: "The optimal query complexity for comparing two remote quantum channels is established. A nonadaptive, ancilla-free randomized protocol matches a lower bound that holds even for fully adaptive coherent strategies."
+summary: "Two laboratories can estimate the similarity of unknown quantum channels at the optimal query cost using shared randomness and local operations."
 authors:
   - Congcong Zheng
   - admin
@@ -17,9 +17,10 @@ hugoblox:
   ids:
     doi: "10.48550/arXiv.2512.10465"
 date: '2025-12-11'
-lastmod: '2026-06-02'
+lastmod: "2026-11-05"
 featured: false
 draft: false
+topics: [Verification and characterization, Distributed estimation and learning]
 tags:
   - distributed quantum estimation
   - quantum channels
@@ -29,13 +30,17 @@ categories:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2512.10465"
-  - type: source
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2512.10465"
+  - type: event
+    label: AQIS 2026 talk
+    url: "https://aqis-conf.org/2026/pragram/"
 projects: []
 publishDate: '2025-12-11'
 publication_types:
   - '3'
 publication:
   name: "arXiv preprint arXiv:2512.10465"
-abstract: "We formulate distributed similarity estimation of quantum channels through the normalized inner product of their Choi states. The optimal query complexity is the maximum of the square root of the channel dimension divided by the additive error and the inverse squared error. The lower bound permits adaptive coherent strategies, ancillas, and multiple communication rounds, while the matching randomized algorithm is nonadaptive and ancilla-free. The algorithm also provides a quadratic improvement over classical-shadow baselines."
+abstract: "We determine the number of queries needed to estimate the normalized overlap of the Choi operators of two quantum channels held at separate sites. In dimension d, with additive error ε and constant success probability, the optimal cost per channel scales as the larger of √d/ε and 1/ε². The lower bound allows coherent adaptive queries, local quantum memory and multiple rounds of classical communication. A nonadaptive protocol attains it without ancillas by coordinating local preparations and measurement bases through shared randomness."
 ---

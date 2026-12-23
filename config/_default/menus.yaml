@@ -5,9 +5,15 @@ main:
   - name: News
     url: /#news
     weight: 20
+  - name: Research
+    url: /#research
+    weight: 25
   - name: Publications
-    url: /#publications
+    url: /publication/
     weight: 30
+  - name: Students
+    url: /#students
+    weight: 35
   - name: Software
     url: /#software
     weight: 40

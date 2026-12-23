@@ -20,6 +20,7 @@ date: '2026-04-21'
 lastmod: '2026-04-21'
 featured: true
 draft: false
+topics: [Verification and characterization, Distributed estimation and learning]
 tags:
   - distributed quantum estimation
   - randomized measurements
@@ -29,9 +30,8 @@ categories:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2506.19574"
-  - type: source
-    url: "https://doi.org/10.1038/s41534-026-01247-6"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2506.19574"
 projects: []
 publishDate: '2026-04-21'

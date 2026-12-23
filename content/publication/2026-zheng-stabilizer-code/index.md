@@ -20,6 +20,7 @@ date: '2026-06-09'
 lastmod: '2026-06-09'
 featured: false
 draft: false
+topics: [Quantum information theory, Verification and characterization]
 tags:
   - quantum verification
   - stabilizer codes
@@ -29,9 +30,8 @@ categories:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2409.19699"
-  - type: source
-    url: "https://doi.org/10.1088/2058-9565/ae723b"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2409.19699"
 projects: []
 publishDate: '2026-06-09'

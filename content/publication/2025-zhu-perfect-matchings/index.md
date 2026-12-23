@@ -28,6 +28,7 @@ date: '2025-04-22'
 lastmod: '2025-04-22'
 featured: false
 draft: false
+topics: [Photonic quantum computing, Quantum algorithms and walks]
 tags:
   - photonic quantum computing
   - perfect matchings
@@ -37,8 +38,6 @@ categories:
 links:
   - type: pdf
     url: "https://www.nature.com/articles/s41467-025-58711-8.pdf"
-  - type: source
-    url: "https://doi.org/10.1038/s41467-025-58711-8"
 projects: []
 publishDate: '2025-04-22'
 publication_types:

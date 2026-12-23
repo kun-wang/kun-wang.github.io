@@ -1,3 +1,21 @@
+📰 **2026.12**---Two new preprints explore [when entanglement helps classical communication](/publication/2026-wang-entanglement-communication/) and [how permuting channel inputs changes capacity](/publication/2026-wang-assisted-capacity/).
+
+🎉 **2026.12**---Our paper on verifying entangled measurements with local input states appeared in [Quantum Science and Technology](https://doi.org/10.1088/2058-9565/aec6d3).
+
+📰 **2026.12**---Our [new preprint on unitary tomography](/publication/2026-zheng-memory-tomography/) shows how quantum memory reduces the number of queries needed to learn a channel without feedback.
+
+📰 **2026.11**---My [two-stage verification protocol](/publication/2026-wang-two-stage-verification/) tests a continuous-variable source against a pure target without assuming a bound on the source energy.
+
+📰 **2026.11**---We revised our [worst-case sample bounds for distributed overlap estimation](/publication/2026-huang-worst-case/) for local Clifford, Haar and Pauli measurements.
+
+📰 **2026.10**---My [new preprint on cross-platform verification](/publication/2026-wang-cross-platform-cv/) compares continuous-variable states using data collected separately at two laboratories.
+
+🎉 **2026.10**---My paper on adaptive fidelity certification for stabilizer states appeared in [Physical Review A](https://doi.org/10.1103/trg6-b2t9).
+
+🎉 **2026.10**---[Chinese Physics B](https://doi.org/10.1088/1674-1056/aeb252) accepted our paper on spatial search with pseudo-Hermitian quantum walks.
+
+🎤 **2026.08**---Our work on [distributed similarity estimation of quantum channels](/publication/2025-zheng-channel-similarity/) was selected for a talk at [AQIS 2026](https://aqis-conf.org/2026/pragram/).
+
 🎉 **2026.06**---Our work *Efficient Verification of Stabilizer Code Subspaces with Local Measurements* was published in [Quantum Science and Technology](https://doi.org/10.1088/2058-9565/ae723b).
 
 📰 **2026.06**---Our work *Bipartite Gaussian Boson Sampling for Hamiltonian Cycles in Directed Graphs* was submitted to [arXiv](https://arxiv.org/abs/2606.28775).

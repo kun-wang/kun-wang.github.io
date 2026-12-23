@@ -5,6 +5,8 @@
 title: Publications
 summary: A complete research archive covering quantum information theory, verification, error processing, distributed estimation, and photonic quantum computing.
 cms_exclude: true
+cascade:
+  reading_time: false
 
 # View.
 view: citation

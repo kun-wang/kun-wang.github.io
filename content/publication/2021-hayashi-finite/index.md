@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1109/TIT.2021.3064009"
-tags: 
+topics: [Quantum information theory]
+tags:
 - resource theory of coherence
 - quantum coherence distillation
 - quantum information theory
@@ -39,6 +40,7 @@ links:
   - type: pdf
     url: "https://arxiv.org/pdf/2002.12004"
   - type: source
+    label: Publisher
     url: "https://ieeexplore.ieee.org/document/9370124/"
 # url_dataset: ''
 # url_poster: ''
@@ -55,7 +57,7 @@ links:
 #   Otherwise, set `projects = []`.
 projects: []
 publication:
-  name: "IEEE Transactions on Information Theory"
+  name: "IEEE Transactions on Information Theory 67, 3926–3944"
 publishDate: '2021-03-04'
 publication_types:
 - '2'

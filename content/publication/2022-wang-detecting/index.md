@@ -19,7 +19,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1038/s41534-022-00556-w"
-tags: 
+topics: [Quantum information theory, Verification and characterization]
+tags:
 - quantum entanglement detection
 - noisy intermediate-scale quantum
 - positive map criterion
@@ -42,7 +43,8 @@ image:
 links:
   - type: pdf
     url: "https://www.nature.com/articles/s41534-022-00556-w.pdf"
-  - type: source
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2012.14311"
 # url_dataset: ''
 # url_poster: ''
@@ -62,5 +64,5 @@ publication_types:
 - '2'
 abstract: "Quantum entanglement is a key resource in quantum technology, and its quantification is a vital task in the current noisy intermediate-scale quantum (NISQ) era. This paper combines hybrid quantum-classical computation and quasi-probability decomposition to propose two variational quantum algorithms, called variational entanglement detection (VED) and variational logarithmic negativity estimation (VLNE), for detecting and quantifying entanglement on near-term quantum devices, respectively. VED makes use of the positive map criterion and works as follows. Firstly, it decomposes a positive map into a combination of quantum operations implementable on near-term quantum devices. It then variationally estimates the minimal eigenvalue of the final state, obtained by executing these implementable operations on the target state and averaging the output states. Deterministic and probabilistic methods are proposed to compute the average. At last, it asserts that the target state is entangled if the optimized minimal eigenvalue is negative. VLNE builds upon a linear decomposition of the transpose map into Pauli terms and the recently proposed trace distance estimation algorithm. It variationally estimates the well-known logarithmic negativity entanglement measure and could be applied to quantify entanglement on near-term quantum devices. Experimental and numerical results on the Bell state, isotropic states, and Breuer states show the validity of the proposed entanglement detection and quantification methods."
 publication:
-  name: "npj Quantum Information"
+  name: "npj Quantum Information 8, 52"
 ---

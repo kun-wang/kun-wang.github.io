@@ -18,6 +18,7 @@ date: '2025-07-10'
 lastmod: '2025-07-10'
 featured: false
 draft: false
+topics: [Verification and characterization]
 tags:
   - quantum verification
   - entangled subspaces
@@ -27,9 +28,8 @@ categories:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2412.19540"
-  - type: source
-    url: "https://doi.org/10.1007/s11432-024-4515-1"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2412.19540"
 projects: []
 publishDate: '2025-07-10'

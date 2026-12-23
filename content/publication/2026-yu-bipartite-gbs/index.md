@@ -20,6 +20,7 @@ date: '2026-06-27'
 lastmod: '2026-06-27'
 featured: true
 draft: false
+topics: [Photonic quantum computing, Continuous variables, Quantum algorithms and walks]
 tags:
   - photonic quantum computing
   - Gaussian boson sampling
@@ -30,7 +31,8 @@ categories:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2606.28775"
-  - type: source
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2606.28775"
 projects: []
 publishDate: '2026-06-27'

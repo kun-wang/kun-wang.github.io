@@ -13,7 +13,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.48550/arXiv.2312.13730"
-tags: 
+topics: [Verification and characterization]
+tags:
 - quantum estimation
 - QCVV
 categories: 
@@ -35,7 +36,8 @@ image:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2312.13730"
-  - type: source
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2312.13730"
 # url_dataset: ''
 # url_poster: ''
@@ -54,6 +56,6 @@ publication:
   name: "arXiv preprint arXiv:2312.13730"
 publishDate: '2023-12-21'
 publication_types:
-- '2'
+- '3'
 abstract: "We propose an efficient protocol to estimate the fidelity of an n-qubit entangled measurement device, requiring only qubit state preparations and classical data post-processing. It works by measuring the eigenstates of Pauli operators, which are strategically selected according to their importance weights and collectively contributed by all measurement operators. We rigorously analyze the protocol's performance and demonstrate that its sample complexity is uniquely determined by the number of Pauli operators possessing non-zero expectation values with respect to the target measurement. Moreover, from a resource-theoretic perspective, we introduce the stabilizer Renyi entropy of quantum measurements as a precise metric to quantify the inherent difficulty of estimating measurement fidelity."
 ---

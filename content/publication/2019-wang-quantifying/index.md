@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1088/1367-2630/ad264e"
-tags: 
+topics: [Quantum information theory]
+tags:
 - quantum entanglement
 - extendibility of quantum entanglement
 - entanglement measure
@@ -38,9 +39,8 @@ image:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/1911.07433"
-  - type: source
-    url: "https://doi.org/10.1088/1367-2630/ad264e"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/1911.07433"
 # url_video: ''
 # url_dataset: ''

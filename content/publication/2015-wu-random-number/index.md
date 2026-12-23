@@ -20,14 +20,12 @@ date: '2015-05-21'
 lastmod: '2015-05-21'
 featured: false
 draft: false
+topics: [Photonic quantum computing]
 tags:
   - quantum random numbers
   - smartphone camera
 categories:
   - research
-links:
-  - type: source
-    url: "https://doi.org/10.1117/12.2183338"
 projects: []
 publishDate: '2015-05-21'
 publication_types:

@@ -13,7 +13,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1109/TIT.2021.3060452"
-tags: 
+topics: [Quantum information theory, Quantum communication]
+tags:
 - entanglement-assisted classical communication
 - single-letter capacity
 - random permutation
@@ -38,6 +39,7 @@ links:
   - type: pdf
     url: "https://arxiv.org/pdf/2001.01845"
   - type: source
+    label: Publisher
     url: "https://ieeexplore.ieee.org/document/9358235"
   - type: video
     url: "https://confcats-event-sessions.s3.amazonaws.com/isit20/videos/1154.mp4"
@@ -58,13 +60,7 @@ publication_types:
 - '2'
 abstract: "We study classical communication over a noisy quantum channel when bipartite states are preshared between the sender and the receiver, and one of the following encoding strategies are available: i) local operations; ii) local operations and one-way classical communication; iii) local operations and global permutations. Our main result is a capacity formula for strategy iii). This formula's two endpoints are the capacity formula in strategy i) and the entanglement-assisted classical capacity. Interestingly, these capacities satisfy the strong converse property, and thus the formula serves as a sharp dividing line between achievable and unachievable rates of communication. We prove that the difference between the capacities by strategy i) and strategy iii) is upper bounded by the discord of formation of the preshared state. What's more, we show that strategy ii) has no advantage over strategy i) in the weak converse regime. As examples, we derive these capacities analytically by the above strategies for some fundamental quantum channels. In some cases, the capacity of strategy iii) is strictly larger than those of strategies i) and ii) whenever entanglement assistance is available. Our results witness the power of random permutation in entanglement-assisted classical communication."
 publication:
-  name: "IEEE Transactions on Information Theory"
+  name: "IEEE Transactions on Information Theory 67, 3905–3925"
 ---
 
-## Abstract
-
-{{< param abstract >}}
-
----
-
-Published in [IEEE Transactions on Information Theory](https://doi.org/10.1109/TIT.2021.3060452).
+The [2026 follow-up](/publication/2026-wang-assisted-capacity/) extends the capacity formula for local operations and global permutations to mixed shared states.

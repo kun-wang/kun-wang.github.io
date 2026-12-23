@@ -36,6 +36,7 @@ date: '2025-02-27'
 lastmod: '2025-02-27'
 featured: false
 draft: false
+topics: [Quantum algorithms and walks]
 tags:
   - quantum algorithms
   - Hamiltonian spectra
@@ -45,8 +46,6 @@ categories:
 links:
   - type: pdf
     url: "https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.4c01601"
-  - type: source
-    url: "https://doi.org/10.1021/acs.jctc.4c01601"
 projects: []
 publishDate: '2025-02-27'
 publication_types:

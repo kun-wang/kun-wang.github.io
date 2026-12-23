@@ -16,15 +16,13 @@ date: '2025-11-20'
 lastmod: '2025-11-20'
 featured: false
 draft: false
+topics: [Quantum information theory, Verification and characterization]
 tags:
   - fidelity estimation
   - nonstabilizerness
   - quantum resource theory
 categories:
   - research
-links:
-  - type: source
-    url: "https://doi.org/10.1103/l8tq-hhxk"
 projects: []
 publishDate: '2025-11-20'
 publication_types:

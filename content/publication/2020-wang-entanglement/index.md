@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1038/s41598-019-57302-0"
-tags: 
+topics: [Quantum information theory]
+tags:
 - quantum entanglement
 - uncertainty relation
 - majorization
@@ -37,9 +38,13 @@ image:
 
 # links:
 links:
+  - type: preprint
+    label: arXiv
+    url: "https://arxiv.org/abs/1807.02236"
   - type: pdf
     url: "https://www.nature.com/articles/s41598-019-57302-0.pdf?pdf=button%20sticky"
   - type: source
+    label: Publisher
     url: "https://www.nature.com/articles/s41598-019-57302-0"
 # url_video: ''
 # url_dataset: ''
@@ -58,5 +63,5 @@ publication_types:
 - '2'
 abstract: "In this paper we investigate the relationship between direct-sum majorization formulation of uncertainty relations and entanglement, for the case of two observables. Our primary results are entanglement detection methods based on direct-sum majorization uncertainty relations. These detectors provide a set of sufficient conditions for detecting entanglement whose number grows linearly with the dimension of the state being detected."
 publication:
-  name: "Scientific Reports"
+  name: "Scientific Reports 10, 452"
 ---

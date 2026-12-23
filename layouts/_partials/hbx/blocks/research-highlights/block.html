@@ -1,0 +1,24 @@
+{{ $content := .wcBlock.content }}
+<div class="research-section">
+  <h2 class="text-center text-3xl font-bold text-gray-900 dark:text-white">{{ $content.title }}</h2>
+  <div class="research-grid">
+    {{ range $content.items }}
+      <article>
+        {{ partial "research-diagram.html" .diagram }}
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+        <div class="research-links">
+          {{ range .papers }}
+            {{ $label := index . 0 }}
+            {{ $paper := printf "/publication/%s" (index . 1) }}
+            {{ with site.GetPage $paper }}
+              <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ $label }}</a>
+            {{ else }}
+              {{ errorf "Missing research highlight page %s" $paper }}
+            {{ end }}
+          {{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+</div>

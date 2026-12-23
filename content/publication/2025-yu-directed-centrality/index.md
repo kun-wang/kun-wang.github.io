@@ -24,15 +24,13 @@ date: '2025-07-21'
 lastmod: '2025-07-21'
 featured: false
 draft: false
+topics: [Quantum algorithms and walks]
 tags:
   - quantum algorithms
   - directed graphs
   - centrality ranking
 categories:
   - research
-links:
-  - type: source
-    url: "https://doi.org/10.1103/sv7q-gknn"
 projects: []
 publishDate: '2025-07-21'
 publication_types:

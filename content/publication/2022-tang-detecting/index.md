@@ -15,7 +15,8 @@ author_notes:
 hugoblox:
   ids:
     doi: "10.1088/1402-4896/ad7a2a"
-tags: 
+topics: [Verification and characterization, Quantum error mitigation]
+tags:
 - twirling
 - quantum error mitigation
 - measurement error mitigation
@@ -38,9 +39,8 @@ image:
 links:
   - type: pdf
     url: "https://arxiv.org/pdf/2206.13743"
-  - type: source
-    url: "https://doi.org/10.1088/1402-4896/ad7a2a"
-  - type: arxiv
+  - type: preprint
+    label: arXiv
     url: "https://arxiv.org/abs/2206.13743"
 # url_source: 'https://arxiv.org/abs/2206.13743'
 # url_dataset: ''

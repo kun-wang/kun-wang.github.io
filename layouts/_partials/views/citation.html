@@ -1,0 +1,13 @@
+{{/* Use Hugo Blox's link builder even for records whose only link is a DOI. */}}
+{{ $item := .item }}
+{{ $venue := partial "functions/resolve_publication.html" $item }}
+<article class="pub-list-item view-citation">
+  <h3><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h3>
+  <div class="li-cite-author">{{ partial "page_metadata_authors" $item }}</div>
+  <div class="citation-source">
+    <span>{{ $venue.display_short | markdownify }} ({{ $item.Date.Year }})</span>
+    <div class="flex flex-wrap gap-3">
+      {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+    </div>
+  </div>
+</article>

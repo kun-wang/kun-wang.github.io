@@ -16,16 +16,21 @@
 
     {{- if gt $index 0 }}, {{ end -}}
     <span{{ if $highlightName }} class="font-bold"{{ end }}>
-      {{- if $termPage -}}
+      {{- if $highlightName -}}
+        <a href="{{ site.Home.RelPermalink }}#about">{{ $display }}</a>
+      {{- else if and $termPage $termPage.RelPermalink -}}
         <a href="{{ $termPage.RelPermalink }}">{{ $display }}</a>
       {{- else -}}
         {{ $display }}
       {{- end -}}
     </span>
-    {{- if isset $.Params "author_notes" -}}
+    {{- if lt $index (len ($.Params.author_notes | default slice)) -}}
       {{- with (index $.Params.author_notes $index) -}}
         <span class="relative inline-block ml-1" x-data="{ tooltip: false }">
           <button
+            @focus="tooltip = true"
+            @blur="tooltip = false"
+            @keydown.escape="tooltip = false"
             @mouseenter="tooltip = true"
             @mouseleave="tooltip = false"
             @click="tooltip = !tooltip"

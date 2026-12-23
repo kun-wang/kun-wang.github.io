@@ -12,7 +12,8 @@ authors:
 hugoblox:
   ids:
     doi: "10.1109/ISIT44484.2020.9174283"
-tags: 
+topics: [Quantum information theory]
+tags:
 - quantum entanglement
 - unextendibility
 - quantum information theory
@@ -36,6 +37,7 @@ links:
   - type: pdf
     url: "https://arxiv.org/pdf/1911.07433.pdf"
   - type: source
+    label: Publisher
     url: "https://ieeexplore.ieee.org/document/9174283"
   - type: video
     url: "https://confcats-event-sessions.s3.amazonaws.com/isit20/videos/1178.mp4"
