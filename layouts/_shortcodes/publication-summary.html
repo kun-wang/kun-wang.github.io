@@ -21,7 +21,14 @@
 </dl>
 <p class="pub-venues">
   {{ $journals := (index $catalog.groups 0).papers }}
-  {{ range $i, $venue := slice "Physical Review Letters" "PRX Quantum" "IEEE Transactions on Information Theory" "npj Quantum Information" }}
+  {{ range $i, $venue := slice
+    "National Science Review"
+    "Science China Information Sciences"
+    "Physical Review Letters"
+    "PRX Quantum"
+    "IEEE Transactions on Information Theory"
+    "npj Quantum Information"
+  }}
     {{ $count := 0 }}
     {{ range $journals }}{{ if hasPrefix .Params.publication.name $venue }}{{ $count = add $count 1 }}{{ end }}{{ end }}
     {{ if $i }} · {{ end }}<span>{{ $venue }} <strong>({{ $count }})</strong></span>

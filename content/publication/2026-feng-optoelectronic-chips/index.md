@@ -19,7 +19,7 @@ authors:
   - Guangcan Guo
 author_notes:
   - "Equal Contribution"
-  - "Equal Contribution"
+  - "Equal Contribution (co-first author)"
   - "Equal Contribution"
   - "Equal Contribution"
   - "Equal Contribution"
