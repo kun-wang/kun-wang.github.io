@@ -79,15 +79,14 @@
   background: color-mix(in srgb, var(--paper-link) 6%, transparent);
   border-left: 3px solid var(--paper-link);
 }
-.news-list a, .research-links a, .pub-profiles a, .pub-list-item h3 a:hover {
+.research-links a, .pub-profiles a, .pub-list-item h3 a:hover {
   color: var(--paper-link);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .18em;
 }
 .research-links a, .pub-profiles a { font-weight: 600; }
-.news-list a:hover, .research-links a:hover, .pub-profiles a:hover { text-decoration-thickness: 2px; }
-.news-list-item { line-height: 1.65; overflow-wrap: anywhere; }
+.research-links a:hover, .pub-profiles a:hover { text-decoration-thickness: 2px; }
 
 .pub-index { padding-block: 3rem; }
 .pub-totals {

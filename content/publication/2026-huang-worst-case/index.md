@@ -11,9 +11,9 @@ author_notes:
   - "Corresponding Author"
 hugoblox:
   ids:
-    doi: "10.48550/arXiv.2605.14256"
-date: '2026-05-14'
-lastmod: "2026-11-23"
+    doi: "10.1103/jnxx-skyq"
+date: '2026-12-21'
+lastmod: '2026-12-23'
 featured: false
 draft: false
 topics: [Distributed estimation and learning]
@@ -30,10 +30,10 @@ links:
     label: arXiv
     url: "https://arxiv.org/abs/2605.14256"
 projects: []
-publishDate: '2026-05-14'
+publishDate: '2026-12-21'
 publication_types:
-  - '3'
+  - '2'
 publication:
-  name: "arXiv preprint arXiv:2605.14256"
+  name: "Physical Review A (accepted manuscript)"
 abstract: "We study overlap estimation for two n-qubit states held in separate laboratories. Symmetry reduces the optimization to kernels that depend on Hamming distance, and unbiasedness determines a unique kernel in that class. At fixed additive error and failure probability, our fourth-moment bounds give per-party sample upper bounds of O(5.25<sup>n/2</sup>) for local Clifford sampling and O(4<sup>n/2</sup>) for local Haar sampling. For independent single-qubit Pauli shadows, the upper bound is O(7.5<sup>n/2</sup>) for large n."
 ---
