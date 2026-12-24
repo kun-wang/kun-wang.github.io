@@ -2,7 +2,7 @@
 title: ""
 summary: "Kun Wang's research in quantum communication, verification and photonic quantum computing at NUDT."
 date: 2024-01-18
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 type: landing
 
 sections:
